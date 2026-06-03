@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YouTube Subscribe Generator</title>
+</head>
+<body>
+<h1>YouTube Subscribe Link Generator</h1>
+
+<input id="channel" placeholder="@channelname">
+<button onclick="generate()">Generate</button>
+
+<p id="result"></p>
+
+<script>
+function generate() {
+  const channel = document.getElementById("channel").value;
+  const link = "https://www.youtube.com/" + channel + "?sub_confirmation=1";
+  document.getElementById("result").innerHTML =
+    '<a href="' + link + '" target="_blank">' + link + '</a>';
+}
+</script>
+
+</body>
+</html>
